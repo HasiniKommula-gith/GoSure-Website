@@ -1,0 +1,387 @@
+
+
+
+.blog-section {
+  width: 100%;
+  background-color: #f5f5f5;
+  min-height: 100vh;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+
+
+
+section {
+    padding: 5rem 4rem;
+    max-width: 100% !important;
+}
+
+@media (max-width: 768px) {
+    section { padding: 3rem 1.25rem !important; }
+}
+
+
+/* Header Section */
+.blog-header {
+  background-color: #003b5c;
+  padding: 50px 20px;
+  text-align: center;
+  position: relative;
+}
+
+.logo-wrapper {
+  display: flex;
+  justify-content: center;
+  margin: 0;
+}
+
+.center-logo {
+  height: 70px;
+  width: auto;
+}
+
+.header-content {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.header-title {
+  color: #ffffff;
+  font-size: 36px;
+  font-weight: 600;
+  margin: 0 0 12px 0;
+  letter-spacing: -0.5px;
+}
+
+.header-subtitle {
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 400;
+  margin: 0;
+  opacity: 0.95;
+}
+
+.logo-container {
+  margin-top: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.gosure-logo {
+  height: 40px;
+  width: auto;
+}
+
+/* Cards Wrapper */
+.cards-wrapper {
+  max-width: 1200px;
+  margin: 20px auto;
+  padding: 40px;
+  background: #ffffff;
+  border-radius: 20px;
+  /* Multi-layered shadow for a soft, dynamic depth effect */
+  box-shadow: 
+    0 20px 70px rgba(0, 0, 0, 0.04),
+    0 40px 100px rgba(0, 0, 0, 0.02);
+}
+
+/* Cards Container */
+.cards-container {
+  display: grid;
+  /* Creates 3 columns on desktop, wraps automatically on tablet/mobile */
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+}
+
+/* Individual Blog Card */
+.blog-card {
+  background: #ffffff;
+  border-radius: 10px;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  min-height: 360px;
+  display: flex;
+  flex-direction: column;
+}
+
+.blog-card:hover {
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+  transform: translateY(-4px);
+}
+
+/* Left Border Accent */
+
+.feature-card {
+    background: white;
+    border-radius: 20px; /* Matches the soft outer corners of the image */
+    padding: 2.5rem;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05); /* Softer, professional shadow */
+    display: flex;
+    flex-direction: column;
+    position: relative; /* Essential for positioning the blue bar */
+    box-sizing: border-box;
+    height: 520px;
+    overflow: hidden;
+    border: 1px solid #f0f0f0; /* Subtle outer border */
+    transition: transform 0.3s ease;
+    border-left: 6px solid #0066cc;
+    
+    
+}
+
+
+/* Hover effect to match the image interaction */
+.feature-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+}
+
+/* Card Content */
+.card-content {
+ display: flex;
+  flex-direction: column;
+  height: 100%;
+  flex-grow: 1;
+}
+
+/* Category Tag */
+.card-category {
+color: #00b4d8; /* Brighter blue for the category */
+  font-size: 0.85rem;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+/* Card Title */
+.card-title {
+ margin: 0 0 18px 0;
+}
+
+.card-title a {
+  text-decoration: none;
+  color: #0066cc; /* Deep corporate blue */
+  font-size: 1.35rem;
+  font-weight: 500;
+  line-height: 1.4;
+}
+
+.card-title a:hover {
+  color: #0066cc;
+}
+
+/* Author Section */
+.author-section {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+.author-image {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 1px solid #eee;
+}
+
+.author-name {
+ color: #64748b;
+  font-size: 0.85rem;
+}
+
+/* Card Description */
+.card-description {
+  color: #475569;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  margin-bottom: 30px;
+  flex-grow: 1; /* Pushes the 'Read More' link to the bottom */
+}
+
+
+/* Read More Link */
+.read-more-link {
+ color: #0066cc;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 0.95rem;
+  margin-top: auto; /* Absolute insurance for bottom alignment */
+  transition: opacity 0.2s;
+}
+
+.read-more-link:hover {
+  opacity: 0.7;
+  text-decoration: underline;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .cards-wrapper {
+    padding: 20px;
+    margin: 10px;
+  }
+  
+  .feature-card {
+    min-height: auto; /* Allow content to flow on small mobile */
+    padding: 25px;
+  }
+}
+
+/* Large Desktop */
+@media (max-width: 1400px) {
+  .cards-container {
+    gap: 30px;
+  }
+  
+  .cards-wrapper {
+    padding: 50px 30px;
+  }
+}
+
+/* Desktop to Tablet */
+@media (max-width: 1200px) {
+  .cards-container {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+  }
+  
+  .header-title {
+    font-size: 32px;
+  }
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+  .cards-wrapper {
+    padding: 40px 25px;
+  }
+  
+  .card-content {
+    padding: 28px 24px 24px 24px;
+  }
+  
+  .header-title {
+    font-size: 30px;
+  }
+  
+  .header-subtitle {
+    font-size: 15px;
+  }
+}
+
+/* Mobile Large */
+@media (max-width: 768px) {
+  .cards-container {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+  
+  .blog-header {
+    padding: 40px 20px;
+  }
+  
+  .header-title {
+    font-size: 28px;
+  }
+  
+  .cards-wrapper {
+    padding: 35px 20px;
+  }
+  
+  .blog-card {
+    min-height: 340px;
+  }
+}
+
+/* Mobile Medium */
+@media (max-width: 576px) {
+  .header-title {
+    font-size: 26px;
+  }
+  
+  .header-subtitle {
+    font-size: 14px;
+  }
+  
+  .card-title a {
+    font-size: 18px;
+  }
+  
+  .card-description {
+    font-size: 14px;
+  }
+  
+  .card-content {
+    padding: 24px 20px 20px 20px;
+  }
+  
+  .cards-wrapper {
+    padding: 30px 15px;
+  }
+}
+
+/* Mobile Small */
+@media (max-width: 480px) {
+  .header-title {
+    font-size: 24px;
+  }
+  
+  .card-title a {
+    font-size: 17px;
+  }
+  
+  .blog-card {
+    min-height: 320px;
+  }
+  
+  .gosure-logo {
+    height: 35px;
+  }
+}
+
+/* ================= HERO ================= */
+.hero-section {
+  width: 100%;
+  background-color: #ffffff;
+  display: flex;
+  justify-content: center;
+  padding: 20px 20px;
+}
+
+.hero-card {
+  background-color: #002D5B;
+  width: 90%;
+  max-width: 1250px;
+  min-height: 180px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 60px 40px;
+  border-radius: 22px;
+  color: #ffffff;
+  padding-bottom: 10px;
+}
+
+.hero-content h1 {
+  font-size: 32px;
+  font-weight: 600;
+  margin-bottom: 10px;
+  margin-top: 13px;
+}
+
+.hero-content p {
+  font-size: 16px;
+  font-weight: 300;
+  opacity: 0.9;
+}

@@ -1,0 +1,276 @@
+
+<section class="gosure-app">
+
+<section class="hero-section">
+  <div class="hero-card">
+    <div class="hero-content">
+      <h1>An Operating System built for the Future of Insurance</h1>
+      <p>Abstraction and orchestration aren’t optional – they are mission-critical</p>
+    </div>
+  </div>
+</section>
+
+<div class="logo-wrapper">
+  <img src="assets/images/Gosure-logo-2.png" alt="GoSure.AI Logo" class="center-logo">
+</div>
+
+<section class="architecture-container">
+
+  <section class="architecture">
+    <h2 class="arch-title">4-Layer Architecture</h2>
+
+    <!-- Layer 4 -->
+    <div class="layer-card">
+      <div class="layer-info">
+        <div class="layer-title">Layer 4:</div>
+        <div class="layer-subtitle">GoSure Tooling</div>
+      </div>
+      <div class="layer-content">
+        <div class="feature-box">⚡ NO-CODE</div>
+        <div class="feature-box">🔧 FUNCTIONS</div>
+        <div class="feature-box">🤖 AUTOMATIONS</div>
+      </div>
+    </div>
+
+    <!-- Layer 3 -->
+    <div class="layer-card">
+      <div class="layer-info">
+        <div class="layer-title">Layer 3:</div>
+        <div class="layer-subtitle">GoSure Orchestration</div>
+      </div>
+      <div class="layer-content">
+        <div class="feature-box">💾 DATA</div>
+        <div class="feature-box">⚙️ PROCESS</div>
+        <div class="feature-box">🖥️ UI</div>
+      </div>
+    </div>
+
+    <!-- Layer 2 -->
+    <div class="layer-card">
+      <div class="layer-info">
+        <div class="layer-title">Layer 2:</div>
+        <div class="layer-subtitle">Operations & Analytical Data</div>
+      </div>
+      <div class="layer-content full">
+        <div class="abstract-box">Abstracted</div>
+      </div>
+    </div>
+
+    <!-- Layer 1 -->
+    <div class="layer-card">
+      <div class="layer-info">
+        <div class="layer-title">Layer 1:</div>
+        <div class="layer-subtitle">Cloud + AI/ML Layer</div>
+      </div>
+      <div class="layer-content full">
+        <div class="abstract-box">Abstracted</div>
+      </div>
+    </div>
+  </section>
+
+</section>
+
+<section class="abstraction-section">
+   <div id="abstraction" class="anchor-fix"></div>
+  <!-- Top Blue Banner -->
+  <div class="abstraction-banner">
+    <h2>Abstraction</h2>
+    <p>Remove complexity. Unlock speed. Focus on impact.</p>
+  </div>
+
+  <!-- Main White Card -->
+  <div class="abstraction-container section-gap">
+
+    <h3 class="abstraction-title">GoSure Tooling Layer</h3>
+    <p class="abstraction-subtitle">
+      Three powerful tools that eliminate technical complexity and accelerate innovation
+    </p>
+
+    <div class="abstraction-cards">
+
+      <div class="abstraction-card">
+        <h4>⚡ GoSure No-Code</h4>
+        <p>
+          A visual, no-code configuration layer that removes the need for custom development.
+          Design and deploy complex insurance workflows using intuitive, drag-and-drop simplicity.
+        </p>
+      </div>
+
+      <div class="abstraction-card">
+        <h4>🔧 GoSure Functions</h4>
+        <p>
+          Pre-built, reusable business logic components tailored for insurance.
+          Enable plug-and-play execution of common operations across underwriting,
+          claims, and servicing.
+        </p>
+      </div>
+
+      <div class="abstraction-card">
+        <h4>🤖 GoSure Automations</h4>
+        <p>
+          AI-powered automation templates that convert simple prompts into
+          production-ready workflows, drastically reducing build time from months to days.
+        </p>
+      </div>
+
+    </div>
+
+  </div>
+
+  <div class="abstraction-container section-gap">
+
+
+    <h3 class="abstraction-title">Abstracting Complexity & Volatility</h3>
+    <p class="abstraction-subtitle">
+      Protect your business from technology turbulence
+    </p>
+
+    <div class="abstraction-cards">
+
+      <div class="abstraction-card">
+        <h4>📊 Data Layer Abstraction</h4>
+        <p>
+          A unified data interface across all source systems, allowing seamless migrations, upgrades, and integrations without operational disruption
+        </p>
+      </div>
+
+      <div class="abstraction-card">
+        <h4>☁️ Compute Abstraction</h4>
+        <p>
+          Cloud-agnostic infrastructure that scales elastically, avoids vendor lock-in, and eliminates the need for infrastructure rewrites.
+        </p>
+      </div>
+
+      <div class="abstraction-card">
+        <h4>🤖 AI Foundation Abstraction</h4>
+        <p>
+          A model-agnostic AI layer that lets you switch LLMs, upgrade models, or adopt new AI capabilities, without touching your business logic.
+        </p>
+      </div>
+
+    </div>
+
+  </div>
+
+  <div class="complexity-note">
+    <strong>Why Abstraction Matters:</strong>
+    Your insurance business should never be held hostage by technology choices.
+    GoSure absorbs the volatility of data platforms, compute infrastructure,
+    and AI models so you can adapt instantly as technology evolves, without
+    slowing operations or breaking workflows.
+  </div>
+</section>
+
+<section class="abstraction-section section-gap">
+  <div id="orchestration" class="anchor-fix"></div>
+
+  <div class="abstraction-banner" >
+    <h2>Orchestration</h2>
+    <p>From prompt to production - Intelligence embedded at every layer</p>
+  </div>
+
+  <div class="abstraction-container section-gap">
+
+    <section class="orchestration-section">
+
+      <h2 class="section-title">Three-Tier Orchestration Engine</h2>
+      <p class="section-subtitle">
+        Coordinated intelligence across your entire insurance stack
+      </p>
+
+      <div class="cards-wrapper">
+        <div class="orchestrator-card" *ngFor="let card of orchestrationCards">
+          <h3 class="card-title">
+            <span class="icon">{{ card.icon }}</span>
+            {{ card.title }}
+          </h3>
+
+          <p class="card-desc">{{ card.description }}</p>
+
+          <ul class="card-list">
+            <li *ngFor="let point of card.points">{{ point }}</li>
+          </ul>
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+
+  <div class="abstraction-container section-gap">
+
+    <h2 class="pp-title">Prompt-to-Production: AI-Powered Development</h2>
+    <p class="pp-subtitle">Describe the outcome - GoSure builds the system</p>
+
+    <div class="example-container">
+
+      <h3 class="example-title">{{ exampleData.title }}</h3>
+
+      <div class="inner-card prompt-card">
+        <p class="label">Prompt:</p>
+        <p class="prompt-text">“{{ exampleData.prompt }}”</p>
+      </div>
+
+      <div class="inner-card2 deliver-card">
+        <p class="label">GoSure Delivers:</p>
+        <ul class="deliver-list">
+          <li *ngFor="let item of exampleData.delivers">
+            <span class="check">✓</span> {{ item }}
+          </li>
+        </ul>
+        <p class="footer-note">{{ exampleData.footerNote }}</p>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="complexity-note">
+    <strong>The Power of Orchestration:</strong>
+    GoSure doesn’t just automate tasks, it intelligently coordinates data, processes, and interfaces to deliver complete, production-ready business systems. This orchestration layer transforms intent into execution, turning simple prompts into resilient, scalable insurance platforms. <strong> Technology isn’t built anymore. It’s orchestrated.</strong>
+  </div>
+
+  <div class="section-gap">
+
+    <section class="abstraction-section">
+      <div class="abstraction-banner">
+        <h2>SDLC on Steroids</h2>
+        <p>Enterprise-grade speed. Built-in reliability. Zero compromise.</p>
+      </div>
+
+      <div class="carousel-wrapper2">
+        <div class="carousel-track" #track (mouseenter)="pauseAutoPlay()" (mouseleave)="startAutoPlay()">
+          <div class="orchestrator-card" *ngFor="let card of featureCards">
+            <h3 class="card-title">
+              <span class="icon">{{ card.icon }}</span>
+              {{ card.title }}
+            </h3>
+            <p class="card-desc">{{ card.subtitle }}</p>
+            <ul class="card-list">
+              <li *ngFor="let point of card.points">{{ point }}</li>
+            </ul>
+          </div>
+        </div>
+        <div class="complexity-note">
+          <strong>Traditional SDLC vs. GoSure SDLC</strong>
+          Traditional development takes months and depends on specialized teams. GoSure compresses delivery into days, without sacrificing security, scalability, or compliance. This isn’t just faster development. It’s a fundamentally different way to build insurance technology.
+        </div>
+      </div>
+
+      <div class="advantage-wrapper">
+        <div class="advantage-card">
+          <h2 class="advantage-title">{{ title }}</h2>
+          <ul class="advantage-list">
+            <li *ngFor="let item of points">
+              <span class="check-icon">✓</span>
+              <span class="text">{{ item.text }}</span>
+            </li>
+          </ul>
+          <p class="advantage-quote">“{{ quote }}”</p>
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+</section>
+</section>

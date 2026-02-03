@@ -1,0 +1,115 @@
+<nav class="navbar" [class.scrolled]="isScrolled">
+  <div class="nav-container">
+    <img src="assets/images/Gosure-logo-2.png" class="logo-img" alt="GoSure.ai" (click)="navigate('home')"/>
+    <ul class="nav-links" [class.active]="mobileActive">
+  <li>
+    <a routerLink="/gosure/home"
+      routerLinkActive="active"
+      [routerLinkActiveOptions]="{ exact: true }" (click)="mobileActive = false">Home</a>
+  </li>
+  <li>
+    <a  routerLink="/gosure/platform"
+      routerLinkActive="active" (click)="mobileActive = false">Platform</a>
+  </li>
+  <li>
+    <a routerLink="/gosure/blog"
+      routerLinkActive="active" (click)="mobileActive = false">Blog</a>
+  </li>
+  <li>
+    <a routerLink="/gosure/contact"
+      routerLinkActive="active" (click)="mobileActive = false">Contact</a>
+  </li>
+</ul>
+    <a (click)="onGetStarted()" class="cta-button">Get Started</a>
+    <button class="mobile-menu-btn" (click)="toggleMobile()">☰</button>
+    
+  
+  </div>
+</nav>
+
+<div class="gosure-app">
+  <router-outlet></router-outlet>
+
+</div>
+
+
+
+
+<footer class="site-footer">
+  <div class="footer-container">
+
+    <!-- BRAND -->
+    <div class="footer-col brand-col">
+      <h3>GoSure.AI</h3>
+      <p>
+        The operating system for intelligent enterprises.
+        Transforming data, decisions, and delivery—across
+        industries, globally.
+      </p>
+    </div>
+
+    <!-- SOLUTIONS -->
+    <div class="footer-col">
+      <h4>Solutions</h4>
+
+      <strong ><a href="/#top-line-acceleration">Top-Line Acceleration</a></strong>
+      <ul>
+        <li>Cross-Sell Intelligence</li>
+        <li>Affinity Programs</li>
+      </ul>
+
+      <strong><a href="/#bottom-line-efficiency">Bottom-Line Efficiency</a></strong>
+      <ul>
+        <li>Underwriting STP</li>
+        <li>Claims STP</li>
+      </ul>
+
+      <strong><a href="/#ai-powered-automation">AI Powered Automation</a></strong>
+      <ul>
+        <li>Unified Data Platform</li>
+        <li>Intelligent Evaluation</li>
+        <li>Customer & Corporate Portal</li>
+      </ul>
+    </div>
+
+    <!-- PLATFORM -->
+    <div class="footer-col">
+      <h4>Platform</h4>
+
+      <strong><a  [routerLink]="['/gosure/platform']" fragment="abstraction" >Abstraction</a></strong>
+      <ul>
+      <li>  <a [routerLink]="['/gosure/platform']" fragment="abstraction">GoSure Tooling Layer</a></li>
+        <li><a [routerLink]="['/gosure/platform']" fragment="abstraction">Abstracting Complexity & Volatility</a></li>
+      </ul>
+
+      <strong><a [routerLink]="['/gosure/platform']" fragment="orchestration" >Orchestration</a></strong>
+      <ul>
+       <li> <a [routerLink]="['/gosure/platform']" fragment="orchestration">Three-Tier Orchestration Engine</a></li>
+        <li><a [routerLink]="['/gosure/platform']" fragment="orchestration">Prompt-to-Production: AI-Powered Development</a></li>
+      </ul>
+    </div>
+
+    <!-- COMPANY -->
+    <div class="footer-col">
+      <h4>Company</h4>
+      <ul>
+        <li><a [routerLink]="['/gosure/contact']">Contact</a></li>
+      </ul>
+    </div>
+
+    <!-- CONTACT -->
+    <div class="footer-col">
+      <h4 >Contact</h4>
+      <ul>
+        <li>
+          <a>sales@gosure.ai</a>
+        </li>
+      </ul>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2026 GoSure.AI. All rights reserved. | Innovation Meets Insurance</p>
+  </div>
+</footer>

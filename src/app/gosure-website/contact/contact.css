@@ -1,0 +1,210 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+
+
+
+section {
+    padding: 5rem 4rem;
+    max-width: 100% !important;
+}
+
+@media (max-width: 768px) {
+    section { padding: 3rem 1.25rem !important; }
+}
+
+/* OUTER SECTION */
+.contact-section {
+  background: white;
+  padding: 30px 0; /* 🔑 Reduced vertical padding */
+  display: flex;
+  justify-content: center;
+}
+
+/* MAIN WHITE BOX */
+.contact-box {
+  width: 1080px;
+  background: #ffffff;
+  border-radius: 18px;
+  padding: 32px 40px 38px; /* 🔑 Optimized for viewport */
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.08);
+}
+
+/* BRAND */
+.brand {
+  text-align: center;
+  font-size: 24px;
+  font-weight: 600;
+  color: #1e88e5;
+  margin-bottom: 10px;
+}
+.brand span {
+  color: #2c2c54;
+}
+
+/* TITLES */
+.title {
+  text-align: center;
+  font-size: 22px;
+  margin-bottom: 26px;
+  color: #222;
+}
+
+.subtitle {
+  text-align: center;
+  font-size: 19px;
+  margin: 34px 0 18px;
+  color: #222;
+}
+
+/* PRIMARY (TOP) CARDS */
+.primary-cards {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+
+.primary-card {
+  width: 360px;
+  padding: 26px 22px;
+  background: #ffffff;
+  border-radius: 14px;
+  text-align: center;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+}
+
+.primary-card .icon {
+  font-size: 30px;
+  margin-bottom: 10px;
+}
+
+.primary-card h3 {
+  font-size: 16px;
+  color: #0b5ed7;
+  margin-bottom: 6px;
+}
+
+.primary-card p {
+  font-size: 13px;
+  color: #555;
+  line-height: 1.4;
+  margin-bottom: 16px;
+}
+
+.primary-card button {
+ background: linear-gradient(135deg, #0066cc, #00b4d8);
+  color: #fff;
+  border: none;
+  border-radius: 20px;
+  padding: 9px 22px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* SECONDARY CARDS */
+.secondary-cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 22px;
+}
+
+.secondary-card {
+  padding: 22px 18px;
+  background: #ffffff;
+  border-radius: 14px;
+  text-align: center;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+}
+
+.secondary-card .icon {
+  font-size: 28px;
+  margin-bottom: 8px;
+}
+
+.secondary-card h4 {
+  font-size: 14.5px;
+  color: #0b5ed7;
+  margin-bottom: 6px;
+}
+
+.secondary-card p {
+  font-size: 12.5px;
+  color: #555;
+  line-height: 1.4;
+}
+
+/* RESPONSIVE – preserves above-the-fold intent */
+@media (max-width: 1200px) {
+  .contact-box {
+    width: 94%;
+  }
+}
+
+@media (max-width: 900px) {
+  .primary-cards {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .secondary-cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 520px) {
+  .secondary-cards {
+    grid-template-columns: 1fr;
+  }
+}
+
+.logo-wrapper {
+  display: flex;
+  justify-content: center;
+  margin:  0;
+}
+.center-logo {
+  height: 70px;
+  width: auto;
+}.hero-section {
+  width: 100%;
+  background-color: #ffffff;
+  display: flex;
+  justify-content: center;
+  padding: 20px 20px;
+}
+
+.hero-card {
+  background-color: #002D5B;
+  width: 90%;
+  max-width: 1250px;
+  min-height: 180px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 60px 40px;
+  border-radius: 22px;
+  color: #ffffff;
+  padding-bottom: 10px;
+}
+
+.hero-content h1 {
+  font-size: 32px;
+  font-weight: 600;
+  margin-bottom: 10px;
+  margin-top: 13px;
+}
+
+.hero-content p {
+  font-size: 16px;
+  font-weight: 300;
+  opacity: 0.9;
+}
+

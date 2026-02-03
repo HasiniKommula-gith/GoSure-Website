@@ -1,0 +1,46 @@
+
+
+
+<section class="hero-section">
+  <div class="hero-card">
+    <div class="hero-content">
+      <h1>Latest Insights</h1>
+      <p>Perspectives on Enterprise AI, Orchestration, and Resilience</p>
+    </div>
+  </div>
+</section>
+
+<div class="logo-wrapper">
+  <img src="assets/images/Gosure-logo-2.png" alt="GoSure.AI Logo" class="center-logo">
+</div>
+
+<!-- BLOG SECTION -->
+
+
+  <!-- Cards Container -->
+   
+  <div class="cards-wrapper">
+    <div class="cards-container">
+      <div class="feature-card" *ngFor="let article of articles">
+        
+        <div class="card-content">
+          <div class="card-category">{{ article.category }}</div>
+          
+          <h3 class="card-title">
+            <a [routerLink]="['/gosure/article', article.id]">{{ article.title }}</a>
+          </h3>
+          
+          <div class="author-section">
+            <img [src]="article.authorImage" [alt]="article.authorImage" class="author-image">
+            <span class="author-name">{{ article.authorName }}</span>
+          </div>
+          
+          <p class="card-description">{{ article.description }}</p>
+          
+<a [routerLink]="['/gosure/article', article.id]" class="read-more-link">
+  Read More →
+</a>
+        </div>
+      </div>
+    </div>
+  </div>
